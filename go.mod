@@ -1,3 +1,1 @@
-module github.com/daedaleanai/ublox
-
-go 1.11
+module github.com/symmatree/ublox
