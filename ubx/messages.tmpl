@@ -134,7 +134,7 @@ func mkMsg(classId, sz uint16, frame []byte) Message {
 	       	{{- if eq 1 (len $v)}}
        		return new({{(index $v 0).TypeName}})
     	   	{{- else}}
-    
+
        		switch sz {
 	       		{{- range $v}}
 	       			{{- if eq .VarSize 0}}
@@ -149,7 +149,7 @@ func mkMsg(classId, sz uint16, frame []byte) Message {
     	   			{{- end}}
     	   		{{- end}}
     	   }
- 
+
     	   {{- end}}
        {{- end}}
 {{end}}
@@ -166,10 +166,9 @@ func mk{{(index $v 0).TypeName}}(sz uint16, frame []byte) Message {
        {{- range $v}}
             return new({{.TypeName}}) // length: {{.MinSize}}{{if ne .MinSize .MaxFixSize}} .. {{.MaxFixSize}}{{end}}{{if ne 0 .VarSize}} [{{.VarSize}}]{{end}}
             {{- range .Blocks}}{{if .IsSubtypeField}} subtype byte: {{.Subtype}}{{end}}{{end}}
-       {{- end}}	
+       {{- end}}
 }
 {{- end}}
 {{- end}}
 
 */
-

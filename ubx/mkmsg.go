@@ -17,7 +17,6 @@ func mkCfgPrt(sz uint16, frame []byte) Message {
 	case 0:
 		return new(CfgPrt4) // 20  i2c
 	}
-	return nil
 }
 
 func mkMgaFlashAck(sz uint16, frame []byte) Message {

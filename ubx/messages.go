@@ -5969,7 +5969,8 @@ func (v NavDgpsFlags) String() string {
 
 // NavDop (Periodic/Polled) Dilution of precision
 // Class/Id 0x01 0x04 (18 bytes)
-//  DOP values are dimensionless.  All DOP values are scaled by a factor of 100. If the unit transmits a value of e.g.  156, the DOP value is 1.56.
+//
+//	DOP values are dimensionless.  All DOP values are scaled by a factor of 100. If the unit transmits a value of e.g.  156, the DOP value is 1.56.
 type NavDop struct {
 	ITOW_ms uint32 // [ms] GPS time of week of the navigation epoch. See the description of iTOW for details.
 	GDOP    uint16 // Geometric DOP

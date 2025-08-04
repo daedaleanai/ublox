@@ -24,8 +24,7 @@
 // a much better string constant than having const DEFAULT = "default" somewhere. I don't care if it's
 // the official idiom, it is wrong.)
 //
-//  Source:
-// 		u-blox 8 / u-blox M8 Receiver description (UBX-13003221)  R21 (dc62240) 25 September 2020
-// 		https://www.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_%28UBX-13003221%29.pdf
-//
+//	 Source:
+//			u-blox 8 / u-blox M8 Receiver description (UBX-13003221)  R21 (dc62240) 25 September 2020
+//			https://www.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_%28UBX-13003221%29.pdf
 package ubx

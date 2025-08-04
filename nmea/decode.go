@@ -246,7 +246,7 @@ func parseHHMMSS(hhmmss float64) time.Duration {
 	hhmmss -= 10000. * float64(hh)
 	mm := int(hhmmss) / 100.
 	hhmmss -= 100. * float64(mm)
-	return time.Duration(hh)*time.Hour + time.Duration(mm)*time.Minute + time.Duration(hhmmss*1E9)*time.Nanosecond
+	return time.Duration(hh)*time.Hour + time.Duration(mm)*time.Minute + time.Duration(hhmmss*1e9)*time.Nanosecond
 }
 
 func parseDDMM(ddmm float64) float64 {

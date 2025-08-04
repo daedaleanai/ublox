@@ -6367,7 +6367,7 @@ can be defined on a single port.</Comment>
           <Comment>Port identifier number (= 4 for SPI port)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>4</Subtype>          
+          <Subtype>4</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -6631,7 +6631,7 @@ protocol versions less than 20)</Comment>
           <Comment>Port identifier number (= 0 for I2C (DDC) port)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>0</Subtype>          
+          <Subtype>0</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -8122,7 +8122,7 @@ TIMEPULSE2)</Comment>
       <Checksum>CK_A CK_B</Checksum>
     </Structure>
   </Message>
-  <!-- 
+  <!--
 TODO(lvd) seems same fields with flags subset of the next one
   Message>
     <Name>UBX-CFG-TP5</Name>
@@ -12401,7 +12401,7 @@ new leap second effective</Comment>
           <Comment>Message type (0x01 for this type)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>1</Subtype>                    
+          <Subtype>1</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -12462,7 +12462,7 @@ FLASH-DATA message sent.</Comment>
           <Comment>Message type (0x02 for this type)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>2</Subtype>                    
+          <Subtype>2</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -12495,7 +12495,7 @@ FLASH-DATA message sent.</Comment>
           <Comment>Message type (0x03 for this type)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>3</Subtype>          
+          <Subtype>3</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -14467,7 +14467,7 @@ circle^3]</Comment>
           <Comment>Message type (0x01 for this type)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>1</Subtype>          
+          <Subtype>1</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -14540,7 +14540,7 @@ circle^3]</Comment>
           <Comment>Message type (0x10 for this type)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>0x10</Subtype>          
+          <Subtype>0x10</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -14851,7 +14851,7 @@ supported:
           <Comment>Message type (0x20 for this type)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>0x20</Subtype>          
+          <Subtype>0x20</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -14995,7 +14995,7 @@ supported:
           <Comment>Message type (0x30 for this type)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>0x30</Subtype>                    
+          <Subtype>0x30</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -24724,7 +24724,7 @@ time base</Comment>
           <Comment>Message type (0 for this message)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>0</Subtype>                    
+          <Subtype>0</Subtype>
         </Block>
       </Payload>
       <Checksum>CK_A CK_B</Checksum>
@@ -24749,7 +24749,7 @@ time base</Comment>
           <Comment>Message type (2 for this message)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>2</Subtype>                              
+          <Subtype>2</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -24840,7 +24840,7 @@ oscillator.</Comment>
           <Comment>Message type (3 for this message)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>3</Subtype>          
+          <Subtype>3</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -25013,7 +25013,7 @@ time minus sourced time)</Comment>
           <Comment>Command (must be 0)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>0</Subtype>          
+          <Subtype>0</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -25046,7 +25046,7 @@ time minus sourced time)</Comment>
           <Comment>Command (must be 1)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>1</Subtype>          
+          <Subtype>1</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -25079,7 +25079,7 @@ time minus sourced time)</Comment>
           <Comment>Command (must be 2)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>2</Subtype>                    
+          <Subtype>2</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
@@ -25129,7 +25129,7 @@ time minus sourced time)</Comment>
           <Comment>Command (must be 3)</Comment>
           <Scale>-</Scale>
           <Unit>-</Unit>
-          <Subtype>3</Subtype>                    
+          <Subtype>3</Subtype>
         </Block>
         <Block>
           <Offset>1</Offset>
